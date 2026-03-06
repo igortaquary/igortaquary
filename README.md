@@ -42,6 +42,5 @@ I'm actively seeking international roles that allow me to work on innovative pro
 
 ## Contact
 
-- **Email:** [your.email@example.com](mailto:your.email@example.com)
 - **LinkedIn:** [linkedin.com/in/igortaquary](https://linkedin.com/in/igortaquary)
-- **Portfolio:** [yourportfolio.com](https://yourportfolio.com)
+- **Portfolio:** [igortaquary.com.br](https://igortaquary.com.br)
